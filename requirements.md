@@ -844,6 +844,6 @@ Sanskar is an AI-powered short-form video platform that delivers personalized be
 ---
 
 **Document Version:** 2.0  
-**Last Updated:** [Date]  
+**Last Updated:** [15-02-26]  
 **Status:** Draft for AI for Bharat Competition  
 **Owner:** Sanskar Product Team
